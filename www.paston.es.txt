@@ -1,0 +1,2437 @@
+{
+  "log": {
+    "version": "1.2",
+    "creator": {
+      "name": "WebInspector",
+      "version": "537.36"
+    },
+    "pages": [],
+    "entries": [
+      {
+        "_initialPriority": "High",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "Er",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 49665
+              },
+              {
+                "functionName": "",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 49113
+              },
+              {
+                "functionName": "",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 6559
+              },
+              {
+                "functionName": "",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 6664
+              },
+              {
+                "functionName": "o",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 5381
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "c",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 5546
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 5556
+                },
+                {
+                  "functionName": "ta",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 5324
+                },
+                {
+                  "functionName": "Sr",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 47053
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 58619
+                }
+              ],
+              "parent": {
+                "description": "setTimeout",
+                "callFrames": [
+                  {
+                    "functionName": "Zn",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 4975
+                  },
+                  {
+                    "functionName": "kr",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 46848
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 42894
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 6559
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 6664
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 5579
+                  },
+                  {
+                    "functionName": "ta",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 5324
+                  },
+                  {
+                    "functionName": "vr",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 42307
+                  },
+                  {
+                    "functionName": "Cr",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 51835
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 51776
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 6559
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 6664
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 5579
+                  },
+                  {
+                    "functionName": "ta",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 5324
+                  },
+                  {
+                    "functionName": "Ir",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 51535
+                  },
+                  {
+                    "functionName": "qa",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 16378
+                  },
+                  {
+                    "functionName": "Ha",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 16350
+                  },
+                  {
+                    "functionName": "Ya",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 14936
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 58619
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://f.clarity.ms/collect",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/x-clarity-gzip"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.9,es-ES;q=0.8,es;q=0.7,ru;q=0.6"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "891"
+            },
+            {
+              "name": "Host",
+              "value": "f.clarity.ms"
+            },
+            {
+              "name": "Origin",
+              "value": "https://www.paston.es"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Referer",
+              "value": "https://www.paston.es/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "cross-site"
+            },
+            {
+              "name": "Sec-Fetch-Storage-Access",
+              "value": "active"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 OPR/142.0.0.0"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Opera GX\";v=\"142\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": 755,
+          "bodySize": 1323,
+          "postData": {
+            "mimeType": "",
+            "text": "\u001f\b\u0000\u0000\u0000\u0000\u0000\u0000\nMo\u001b7\u0010ÿJÀ^_Ù\u001cÎp84C\u001eÚC\u001b\u0014Hs¨¡ÃVZ#v\u0015Kð®ä´Eÿ{ÁÝµ´Y\"\b\u0004\tûñï|/ù¯kÝÍóWvÌ!!\u0004ñ\u0004%\u0016¸¿½åÏ§Ç§ðÉÁÑc\u0013E«îsÃZh?|Ü§¾?t7××///W¦ë÷OWmwÝ\u001cm×7ÝjÛ\u001eöÏýÃ©é~¸nOíSMÆÉ[Ã5îæî.\u0018\u0012¢\u0007­1Ü(Á\fI\rQ\u0018ÎÁõÏÇÖ\r²ä{Dþ\u001að^\b\u001eåûtÜíÆ\u001fweÍó?Ç}¿wÃ+\nEÝ\u001d¾dîàNí¦ß?;Lñ1i*dÉÓàáku&³\u000b\bQü\bäg rª¸ â\bÓ\u0018,H)\"2WÎÈT\u0011S¤¥P\u0003QEÊaFdÄ+bTQe$óÁ*Âf\u0004¡txIäI¥\u0010\u00011TÙ\n-\b©©bLHÆaÙ\u0010ýTå\u0012'\u0015H¦(\u0013hAh¾\u0010Y\u0011}Uõ4\u001b#\u001b¢¯â8\u00132\u0011U_\tóå¢ªÇ+Á4\u0011U=fB¬ÊÖÆÞdO\u0010«f¡É \u000f±*[â *\u0017\u001b×e\u0011A¬cÓzZÆ\bTÅÃTÕ4ó\u0014iQ¤¥\nû\u0019\u0011\u0014\u0012¹0Ñ`T«)]\baH¨TÂL%\u0006_v§U9\u0012\u0006®zËaT)«Ñb\u0006çeMýP\u0005Û²\u001eÌ4­¹B\u00188-»Ï,\u0017\"\tXk\"^TR\u0004k\u0015é´n\u0007Â%W51R\u0011\u0016O®\b\u0011\u0006*\u000e\u0019»_:fÀRÅ!<#\u0018\\y2Ëm,¾jYÀ'³è0ú|PdO`®Uò\u0010påt<zÐ ½+\u001fãÑF<¸ò Rå×l3\u0005Y¹$dF\bj8nuE$©jÒ\u0019\b«®(\u0001ö\b¹JU \u0018ÅBåO<:iym\b¶hiÌ!3\u001fösñ\u001e\u0002\u001aF!åá\"y\u001d ¯;<%\u001d6ø@èüt¼ËE,\u000b4¦óu\n¯TD Í6\bÝÖcX½\f\u0006A\u0010\b\u0011\u0010¡ñÌ°BóFbøõz\rw\u0018O4åE\rîÇ?ºb\u0007*Üíï\u001f>¼ÿÕÁm¾YÝï7Çnuzè\u001eþÜµoï]×:¸Í®éº·ï·ÛÛýÛcßïVÝfu/·ÁVôæþËÇÝ_¿¹â\t¢p§HëoýsË^I¬Âí»_~zøÃ­×ÿý\u000f¾äxÊ\u0001\n\u0000\u0000"
+          }
+        },
+        "response": {
+          "status": 204,
+          "statusText": "No Content",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Credentials",
+              "value": "true"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "https://www.paston.es"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 18:40:22 GMT"
+            },
+            {
+              "name": "Request-Context",
+              "value": "appId=cid-v1:a449a586-8786-487f-a449-dc1b282a2628"
+            },
+            {
+              "name": "Server",
+              "value": "nginx"
+            },
+            {
+              "name": "Vary",
+              "value": "Origin"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 0,
+            "mimeType": "text/plain",
+            "compression": 0,
+            "text": ""
+          },
+          "redirectURL": "",
+          "headersSize": 277,
+          "bodySize": 0,
+          "_transferSize": 277,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "51.8.44.252",
+        "startedDateTime": "2026-12-30T18:40:22.821Z",
+        "time": 103.0689999988681,
+        "timings": {
+          "blocked": 10.672999998899991,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.17000000000000004,
+          "wait": 91.74400000050291,
+          "receive": 0.481999999465188,
+          "_blocked_queueing": 10.296999998899992,
+          "_workerStart": -6.146,
+          "_workerReady": -5.986,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        },
+        "_connectionId": "4734"
+      },
+      {
+        "_initialPriority": "High",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 20807
+              },
+              {
+                "functionName": "",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 564
+              },
+              {
+                "functionName": "H",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 384
+              },
+              {
+                "functionName": "A",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 20684
+              },
+              {
+                "functionName": "fetch",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 19972
+              },
+              {
+                "functionName": "fetch",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 37031
+              },
+              {
+                "functionName": "fetch",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 38717
+              },
+              {
+                "functionName": "postToggleActions",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 179122
+              },
+              {
+                "functionName": "toggle",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 178349
+              },
+              {
+                "functionName": "Eo",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 124228
+              },
+              {
+                "functionName": "toggle",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 118284
+              },
+              {
+                "functionName": "",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 120491
+              },
+              {
+                "functionName": "",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 808
+              },
+              {
+                "functionName": "Ie",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 628
+              },
+              {
+                "functionName": "",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 120312
+              },
+              {
+                "functionName": "r",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 4021
+              },
+              {
+                "functionName": "emit",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 3862
+              },
+              {
+                "functionName": "yt",
+                "scriptId": "345",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/EventDetailsMarketBox-GnTf8waf.js",
+                "lineNumber": 1,
+                "columnNumber": 7266
+              },
+              {
+                "functionName": "onOddSelect",
+                "scriptId": "344",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/EventDetailsMarketsSubgroups-B-DnCD7i.js",
+                "lineNumber": 0,
+                "columnNumber": 4445
+              },
+              {
+                "functionName": "j",
+                "scriptId": "199",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-DvnvA8ta.js",
+                "lineNumber": 1,
+                "columnNumber": 5554
+              },
+              {
+                "functionName": "onPress",
+                "scriptId": "200",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-7KH7sG01.js",
+                "lineNumber": 0,
+                "columnNumber": 1585
+              },
+              {
+                "functionName": "",
+                "scriptId": "202",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                "lineNumber": 0,
+                "columnNumber": 11137
+              },
+              {
+                "functionName": "",
+                "scriptId": "202",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                "lineNumber": 0,
+                "columnNumber": 869
+              },
+              {
+                "functionName": "p",
+                "scriptId": "202",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                "lineNumber": 0,
+                "columnNumber": 14448
+              }
+            ]
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "fetch",
+        "cache": {},
+        "request": {
+          "method": "POST",
+          "url": "https://sb2frontend-altenar2.biahosted.com/api/Widget/GetOddsStates",
+          "httpVersion": "",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "sb2frontend-altenar2.biahosted.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/api/Widget/GetOddsStates"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "*/*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9,es-ES;q=0.8,es;q=0.7,ru;q=0.6"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-length",
+              "value": "272"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.paston.es"
+            },
+            {
+              "name": "pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.paston.es/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Opera GX\";v=\"142\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 OPR/142.0.0.0"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 272,
+          "postData": {
+            "mimeType": "application/json",
+            "text": "{\"culture\":\"es-ES\",\"timezoneOffset\":-60,\"integration\":\"paston2\",\"deviceType\":1,\"numFormat\":\"en-GB\",\"countryCode\":\"ES\",\"odds\":[{\"oddId\":5060085606,\"price\":2.55,\"eventId\":18349187,\"marketTypeId\":219,\"selectionTypeId\":1,\"sportTypeId\":12,\"isBoost\":false,\"marketSliceType\":0}]}"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "cache-control",
+              "value": "public,max-age=3"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "a7232c2d3b1624fd-MAD"
+            },
+            {
+              "name": "content-encoding",
+              "value": "br"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 30 Dec 2026 18:40:22 GMT"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=2592000; includeSubDomains"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "via",
+              "value": "1.1 google"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 0,
+            "mimeType": "x-unknown"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 0,
+          "_error": "net::ERR_ABORTED",
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "",
+        "startedDateTime": "2026-12-30T18:40:23.171Z",
+        "time": 248.9580000001297,
+        "timings": {
+          "blocked": 248.9580000001297,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0,
+          "wait": 0,
+          "receive": 0,
+          "_blocked_queueing": 81.41099999920698
+        }
+      },
+      {
+        "_initialPriority": "High",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 17577
+              },
+              {
+                "functionName": "",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 564
+              },
+              {
+                "functionName": "H",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 384
+              },
+              {
+                "functionName": "fetch",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 17374
+              },
+              {
+                "functionName": "fetch",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 119426
+              },
+              {
+                "functionName": "toggle",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 118336
+              },
+              {
+                "functionName": "",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 120491
+              },
+              {
+                "functionName": "",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 808
+              },
+              {
+                "functionName": "Ie",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 628
+              },
+              {
+                "functionName": "",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 120312
+              },
+              {
+                "functionName": "r",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 4021
+              },
+              {
+                "functionName": "emit",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 3862
+              },
+              {
+                "functionName": "yt",
+                "scriptId": "345",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/EventDetailsMarketBox-GnTf8waf.js",
+                "lineNumber": 1,
+                "columnNumber": 7266
+              },
+              {
+                "functionName": "onOddSelect",
+                "scriptId": "344",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/EventDetailsMarketsSubgroups-B-DnCD7i.js",
+                "lineNumber": 0,
+                "columnNumber": 4445
+              },
+              {
+                "functionName": "j",
+                "scriptId": "199",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-DvnvA8ta.js",
+                "lineNumber": 1,
+                "columnNumber": 5554
+              },
+              {
+                "functionName": "onPress",
+                "scriptId": "200",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-7KH7sG01.js",
+                "lineNumber": 0,
+                "columnNumber": 1585
+              },
+              {
+                "functionName": "",
+                "scriptId": "202",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                "lineNumber": 0,
+                "columnNumber": 11137
+              },
+              {
+                "functionName": "",
+                "scriptId": "202",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                "lineNumber": 0,
+                "columnNumber": 869
+              },
+              {
+                "functionName": "p",
+                "scriptId": "202",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                "lineNumber": 0,
+                "columnNumber": 14448
+              }
+            ]
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "fetch",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://sb2betbuilder-altenar2.biahosted.com/api/widget/BetBuilderWidget/CalculateDirectBetbuilder",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "sb2betbuilder-altenar2.biahosted.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/api/widget/BetBuilderWidget/CalculateDirectBetbuilder"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "*/*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9,es-ES;q=0.8,es;q=0.7,ru;q=0.6"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-length",
+              "value": "284"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.paston.es"
+            },
+            {
+              "name": "pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.paston.es/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Opera GX\";v=\"142\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 OPR/142.0.0.0"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 284,
+          "postData": {
+            "mimeType": "application/json",
+            "text": "{\"culture\":\"es-ES\",\"timezoneOffset\":-60,\"integration\":\"paston2\",\"deviceType\":1,\"numFormat\":\"en-GB\",\"countryCode\":\"ES\",\"calculateOdds\":false,\"champId\":2980,\"eventId\":18349187,\"sportTypeId\":12,\"useItalianMode\":false,\"odds\":[{\"id\":5060085606,\"marketTypeId\":219,\"typeId\":1,\"price\":2.55}]}"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "a7232c2d9b08014a-MAD"
+            },
+            {
+              "name": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 30 Dec 2026 18:40:22 GMT"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=2592000; includeSubDomains"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 458,
+            "mimeType": "application/json",
+            "text": "{\"incompatibleOddIds\":[5060085607,5060975355,5060085611,5061117110,5061117120,5061117124,5061117118,5061117122,5061117138,5061117136,5061117140,5061117134,5061117142,5061117130,5061117144,5060070196,5060076693,5060076701,5060076699,5060076683,5060076697,5060076691,5060076685,5060076709,5060076702,5060076713,5060076710,5060076716,5060076722,5060076707,5060076721,5060076715,5060076718,5060076705,5060076724,5060070202],\"isVoidBetBuilder\":false,\"price\":2.55}"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 352,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "[2606:4700:10::6814:22b8]",
+        "startedDateTime": "2026-12-30T18:40:23.179Z",
+        "time": 218.949000000066,
+        "timings": {
+          "blocked": 128.20099999901407,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.16000000000000003,
+          "wait": 90.19199999977799,
+          "receive": 0.39600000127393287,
+          "_blocked_queueing": 127.73199999901408,
+          "_workerStart": -122.209,
+          "_workerReady": -121.959,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        },
+        "_connectionId": "5299"
+      },
+      {
+        "_initialPriority": "High",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 20807
+              },
+              {
+                "functionName": "",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 564
+              },
+              {
+                "functionName": "H",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 384
+              },
+              {
+                "functionName": "A",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 20684
+              },
+              {
+                "functionName": "fetch",
+                "scriptId": "92",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                "lineNumber": 0,
+                "columnNumber": 19972
+              },
+              {
+                "functionName": "fetch",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 37031
+              },
+              {
+                "functionName": "fetch",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 38717
+              },
+              {
+                "functionName": "",
+                "scriptId": "144",
+                "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                "lineNumber": 0,
+                "columnNumber": 119568
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "fetch",
+                  "scriptId": "144",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                  "lineNumber": 0,
+                  "columnNumber": 119461
+                },
+                {
+                  "functionName": "toggle",
+                  "scriptId": "144",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                  "lineNumber": 0,
+                  "columnNumber": 118336
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "144",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                  "lineNumber": 0,
+                  "columnNumber": 120491
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "144",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                  "lineNumber": 0,
+                  "columnNumber": 808
+                },
+                {
+                  "functionName": "Ie",
+                  "scriptId": "144",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                  "lineNumber": 0,
+                  "columnNumber": 628
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "144",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/data-access-BSIaYiAH.js",
+                  "lineNumber": 0,
+                  "columnNumber": 120312
+                },
+                {
+                  "functionName": "r",
+                  "scriptId": "92",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                  "lineNumber": 0,
+                  "columnNumber": 4021
+                },
+                {
+                  "functionName": "emit",
+                  "scriptId": "92",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-yI2qJL0P.js",
+                  "lineNumber": 0,
+                  "columnNumber": 3862
+                },
+                {
+                  "functionName": "yt",
+                  "scriptId": "345",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/EventDetailsMarketBox-GnTf8waf.js",
+                  "lineNumber": 1,
+                  "columnNumber": 7266
+                },
+                {
+                  "functionName": "onOddSelect",
+                  "scriptId": "344",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/EventDetailsMarketsSubgroups-B-DnCD7i.js",
+                  "lineNumber": 0,
+                  "columnNumber": 4445
+                },
+                {
+                  "functionName": "j",
+                  "scriptId": "199",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-DvnvA8ta.js",
+                  "lineNumber": 1,
+                  "columnNumber": 5554
+                },
+                {
+                  "functionName": "onPress",
+                  "scriptId": "200",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/src-7KH7sG01.js",
+                  "lineNumber": 0,
+                  "columnNumber": 1585
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "202",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                  "lineNumber": 0,
+                  "columnNumber": 11137
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "202",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                  "lineNumber": 0,
+                  "columnNumber": 869
+                },
+                {
+                  "functionName": "p",
+                  "scriptId": "202",
+                  "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                  "lineNumber": 0,
+                  "columnNumber": 14448
+                }
+              ]
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "fetch",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://sb2frontend-altenar2.biahosted.com/api/Widget/GetOddsStates",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "sb2frontend-altenar2.biahosted.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/api/Widget/GetOddsStates"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "*/*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9,es-ES;q=0.8,es;q=0.7,ru;q=0.6"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-length",
+              "value": "272"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.paston.es"
+            },
+            {
+              "name": "pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.paston.es/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Opera GX\";v=\"142\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 OPR/142.0.0.0"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 272,
+          "postData": {
+            "mimeType": "application/json",
+            "text": "{\"culture\":\"es-ES\",\"timezoneOffset\":-60,\"integration\":\"paston2\",\"deviceType\":1,\"numFormat\":\"en-GB\",\"countryCode\":\"ES\",\"odds\":[{\"oddId\":5060085606,\"price\":2.55,\"eventId\":18349187,\"marketTypeId\":219,\"selectionTypeId\":1,\"sportTypeId\":12,\"isBoost\":false,\"marketSliceType\":0}]}"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "cache-control",
+              "value": "public,max-age=3"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "a7232c2e785324fd-MAD"
+            },
+            {
+              "name": "content-encoding",
+              "value": "br"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 30 Dec 2026 18:40:22 GMT"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=2592000; includeSubDomains"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "via",
+              "value": "1.1 google"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 137,
+            "mimeType": "application/json",
+            "text": "{\"oddStates\":[{\"id\":5060085606,\"intSelectionId\":3097,\"intEventId\":18349187,\"price\":2.55,\"oddStatus\":0,\"isLive\":false,\"isDirectBB\":true}]}"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 175,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "[2606:4700:10::ac42:971f]",
+        "startedDateTime": "2026-12-30T18:40:23.401Z",
+        "time": 94.91699999853154,
+        "timings": {
+          "blocked": 51.33199999993073,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.173,
+          "wait": 42.65900000016089,
+          "receive": 0.7529999984399183,
+          "_blocked_queueing": 50.90999999993073,
+          "_workerStart": -47.251,
+          "_workerReady": -47.041,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        },
+        "_connectionId": "5290"
+      },
+      {
+        "_initialPriority": "High",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 30398
+              },
+              {
+                "functionName": "",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 1070
+              },
+              {
+                "functionName": "",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 1907
+              },
+              {
+                "functionName": "e",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 0,
+                "columnNumber": 167
+              },
+              {
+                "functionName": "a",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 0,
+                "columnNumber": 370
+              },
+              {
+                "functionName": "",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 0,
+                "columnNumber": 429
+              },
+              {
+                "functionName": "",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 0,
+                "columnNumber": 310
+              },
+              {
+                "functionName": "call",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 31012
+              },
+              {
+                "functionName": "je",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 27703
+              },
+              {
+                "functionName": "call",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 28412
+              },
+              {
+                "functionName": "rt",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 31885
+              },
+              {
+                "functionName": "it",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 31968
+              },
+              {
+                "functionName": "",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 32395
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "at",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 32312
+                },
+                {
+                  "functionName": "Jr",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 48784
+                },
+                {
+                  "functionName": "o",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 51016
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 51279
+                }
+              ],
+              "parent": {
+                "description": "setTimeout",
+                "callFrames": [
+                  {
+                    "functionName": "enqueue",
+                    "scriptId": "63",
+                    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                    "lineNumber": 2,
+                    "columnNumber": 51241
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "63",
+                    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                    "lineNumber": 2,
+                    "columnNumber": 53353
+                  },
+                  {
+                    "functionName": "wo",
+                    "scriptId": "63",
+                    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                    "lineNumber": 2,
+                    "columnNumber": 53364
+                  },
+                  {
+                    "functionName": "bo",
+                    "scriptId": "63",
+                    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                    "lineNumber": 2,
+                    "columnNumber": 53775
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "fetch",
+        "cache": {},
+        "request": {
+          "method": "POST",
+          "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+          "httpVersion": "",
+          "headers": [
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "Referer",
+              "value": "https://www.paston.es/"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 OPR/142.0.0.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Opera GX\";v=\"142\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/plain;charset=UTF-8"
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "medium",
+              "value": "fetch"
+            },
+            {
+              "name": "fmt",
+              "value": "g"
+            }
+          ],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 476,
+          "postData": {
+            "mimeType": "text/plain;charset=UTF-8",
+            "text": "H4sIAAAAAAAACo2QT2vcMBDFv8ucpaK/lqxboGkwbKHUS3oopUjWeCMia92VTCgh372sN+Tc45vH/N7Me4U1xQrupxK9Nlz9IlCnS1rbI15qOhdwnDHGNCPQ0oLguOltpzsmrOKGQDwvPhVwsPrazuUTViCwXTI4AAIvGGpqOKZT8fk7/tmwtiGCgzBx3mnZU6aDor2ZJI1eWIpMz7P1IvZWAIHVn/Bw9nHf8Z3gXkukYdYdVVJN1AreU9MZjF7zWSsLBFI9Xnyp2TeM4GafKxLI6Yu/JcNVPCRf2k0sqU7gXmGtYWy+ITiq3q6UQyrPGIdyt64fmCdcwJUt59tpQ6nNlwl3sBVoeZx72msMVLKoqZlsoMGi5IIZJk0EAnXv4vh3RXDw7e7h/vfjMA7HD2fcwrv5+cf94QAE4gvm/LWC07JT73LE04Ll9tE+cP8T7+Te6VbxihNWybd/4eiBMwACAAA="
+          }
+        },
+        "response": {
+          "status": 0,
+          "statusText": "",
+          "httpVersion": "",
+          "headers": [],
+          "cookies": [],
+          "content": {
+            "size": 0,
+            "mimeType": "x-unknown"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 0,
+          "_error": "net::ERR_BLOCKED_BY_ADBLOCKER",
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "",
+        "startedDateTime": "2026-12-30T18:40:28.419Z",
+        "time": 3.7200000006123446,
+        "timings": {
+          "blocked": 3.7200000006123446,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0,
+          "wait": 0,
+          "receive": 0,
+          "_blocked_queueing": -1
+        }
+      },
+      {
+        "_initialPriority": "High",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "call",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 31637
+              },
+              {
+                "functionName": "je",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 27703
+              },
+              {
+                "functionName": "je",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 27979
+              },
+              {
+                "functionName": "",
+                "scriptId": "63",
+                "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                "lineNumber": 2,
+                "columnNumber": 27870
+              }
+            ],
+            "parent": {
+              "description": "Promise.catch",
+              "callFrames": [
+                {
+                  "functionName": "je",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 27821
+                },
+                {
+                  "functionName": "call",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 28412
+                },
+                {
+                  "functionName": "rt",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 31885
+                },
+                {
+                  "functionName": "it",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 31968
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "63",
+                  "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                  "lineNumber": 2,
+                  "columnNumber": 32395
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "at",
+                    "scriptId": "63",
+                    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                    "lineNumber": 2,
+                    "columnNumber": 32312
+                  },
+                  {
+                    "functionName": "Jr",
+                    "scriptId": "63",
+                    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                    "lineNumber": 2,
+                    "columnNumber": 48784
+                  },
+                  {
+                    "functionName": "o",
+                    "scriptId": "63",
+                    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                    "lineNumber": 2,
+                    "columnNumber": 51016
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "63",
+                    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                    "lineNumber": 2,
+                    "columnNumber": 51279
+                  }
+                ],
+                "parent": {
+                  "description": "setTimeout",
+                  "callFrames": [
+                    {
+                      "functionName": "enqueue",
+                      "scriptId": "63",
+                      "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                      "lineNumber": 2,
+                      "columnNumber": 51241
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "63",
+                      "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                      "lineNumber": 2,
+                      "columnNumber": 53353
+                    },
+                    {
+                      "functionName": "wo",
+                      "scriptId": "63",
+                      "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                      "lineNumber": 2,
+                      "columnNumber": 53364
+                    },
+                    {
+                      "functionName": "bo",
+                      "scriptId": "63",
+                      "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+                      "lineNumber": 2,
+                      "columnNumber": 53775
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "request": {
+          "method": "POST",
+          "url": "https://px.ads.linkedin.com/wa/?medium=xhr&fmt=g",
+          "httpVersion": "",
+          "headers": [
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "Referer",
+              "value": "https://www.paston.es/"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 OPR/142.0.0.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Opera GX\";v=\"142\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/plain;charset=UTF-8"
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "medium",
+              "value": "xhr"
+            },
+            {
+              "name": "fmt",
+              "value": "g"
+            }
+          ],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 476,
+          "postData": {
+            "mimeType": "text/plain;charset=UTF-8",
+            "text": "H4sIAAAAAAAACo2QT2vcMBDFv8ucpaK/lqxboGkwbKHUS3oopUjWeCMia92VTCgh372sN+Tc45vH/N7Me4U1xQrupxK9Nlz9IlCnS1rbI15qOhdwnDHGNCPQ0oLguOltpzsmrOKGQDwvPhVwsPrazuUTViCwXTI4AAIvGGpqOKZT8fk7/tmwtiGCgzBx3mnZU6aDor2ZJI1eWIpMz7P1IvZWAIHVn/Bw9nHf8Z3gXkukYdYdVVJN1AreU9MZjF7zWSsLBFI9Xnyp2TeM4GafKxLI6Yu/JcNVPCRf2k0sqU7gXmGtYWy+ITiq3q6UQyrPGIdyt64fmCdcwJUt59tpQ6nNlwl3sBVoeZx72msMVLKoqZlsoMGi5IIZJk0EAnXv4vh3RXDw7e7h/vfjMA7HD2fcwrv5+cf94QAE4gvm/LWC07JT73LE04Ll9tE+cP8T7+Te6VbxihNWybd/4eiBMwACAAA="
+          }
+        },
+        "response": {
+          "status": 0,
+          "statusText": "",
+          "httpVersion": "",
+          "headers": [],
+          "cookies": [],
+          "content": {
+            "size": 0,
+            "mimeType": "x-unknown"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 0,
+          "_error": "net::ERR_BLOCKED_BY_ADBLOCKER",
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "",
+        "startedDateTime": "2026-12-30T18:40:28.426Z",
+        "time": 16.064000001279055,
+        "timings": {
+          "blocked": 16.064000001279055,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0,
+          "wait": 0,
+          "receive": 0,
+          "_blocked_queueing": -1
+        }
+      },
+      {
+        "_initialPriority": "High",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "Er",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 49665
+              },
+              {
+                "functionName": "",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 49113
+              },
+              {
+                "functionName": "",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 6559
+              },
+              {
+                "functionName": "",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 6664
+              },
+              {
+                "functionName": "o",
+                "scriptId": "74",
+                "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                "lineNumber": 1,
+                "columnNumber": 5381
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "c",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 5546
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 5556
+                },
+                {
+                  "functionName": "ta",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 5324
+                },
+                {
+                  "functionName": "Sr",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 47053
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "74",
+                  "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                  "lineNumber": 1,
+                  "columnNumber": 58619
+                }
+              ],
+              "parent": {
+                "description": "setTimeout",
+                "callFrames": [
+                  {
+                    "functionName": "Zn",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 4975
+                  },
+                  {
+                    "functionName": "kr",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 46848
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 23276
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 6559
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 6664
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 5579
+                  },
+                  {
+                    "functionName": "ta",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 5324
+                  },
+                  {
+                    "functionName": "Si",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 21477
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 26504
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 6559
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 6664
+                  },
+                  {
+                    "functionName": "o",
+                    "scriptId": "74",
+                    "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                    "lineNumber": 1,
+                    "columnNumber": 5381
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "c",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 5546
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 5556
+                    },
+                    {
+                      "functionName": "ta",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 5324
+                    },
+                    {
+                      "functionName": "Ci",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 26148
+                    },
+                    {
+                      "functionName": "Cr",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 51835
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 51776
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 6559
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 6664
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 5579
+                    },
+                    {
+                      "functionName": "ta",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 5324
+                    },
+                    {
+                      "functionName": "Ir",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 51535
+                    },
+                    {
+                      "functionName": "xi",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 25052
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "74",
+                      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+                      "lineNumber": 1,
+                      "columnNumber": 58619
+                    }
+                  ],
+                  "parent": {
+                    "description": "attributes",
+                    "callFrames": [
+                      {
+                        "functionName": "Me",
+                        "scriptId": "202",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                        "lineNumber": 0,
+                        "columnNumber": 8935
+                      },
+                      {
+                        "functionName": "d.onPointerDown",
+                        "scriptId": "202",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                        "lineNumber": 0,
+                        "columnNumber": 13605
+                      },
+                      {
+                        "functionName": "",
+                        "scriptId": "202",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/import-CzUkmcAb.js",
+                        "lineNumber": 0,
+                        "columnNumber": 2685
+                      },
+                      {
+                        "functionName": "fa",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 9904
+                      },
+                      {
+                        "functionName": "pa",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 10058
+                      },
+                      {
+                        "functionName": "va",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 10115
+                      },
+                      {
+                        "functionName": "No",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 31414
+                      },
+                      {
+                        "functionName": "zo",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 31831
+                      },
+                      {
+                        "functionName": "",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 36752
+                      },
+                      {
+                        "functionName": "iu",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 7,
+                        "columnNumber": 36938
+                      },
+                      {
+                        "functionName": "Du",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 9038
+                      },
+                      {
+                        "functionName": "ui",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 33123
+                      },
+                      {
+                        "functionName": "Hl",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 17424
+                      },
+                      {
+                        "functionName": "La",
+                        "scriptId": "137",
+                        "url": "https://sb2wsdk-cdn-altenar2.biahosted.net/chunks/react-dom-Bx_vSdtR.js",
+                        "lineNumber": 4,
+                        "columnNumber": 17212
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://f.clarity.ms/collect",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/x-clarity-gzip"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.9,es-ES;q=0.8,es;q=0.7,ru;q=0.6"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5450"
+            },
+            {
+              "name": "Host",
+              "value": "f.clarity.ms"
+            },
+            {
+              "name": "Origin",
+              "value": "https://www.paston.es"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Referer",
+              "value": "https://www.paston.es/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "cross-site"
+            },
+            {
+              "name": "Sec-Fetch-Storage-Access",
+              "value": "active"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 OPR/142.0.0.0"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Opera GX\";v=\"142\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": 756,
+          "bodySize": 8187,
+          "postData": {
+            "mimeType": "",
+            "text": "\u001f\b\u0000\u0000\u0000\u0000\u0000\u0000\n­[éÛH~\u0004çO÷\"Eç}x¡\u001f.ù*»l·¯²»\u000b\u0006%Q*V±DµÄº¼X`¢\u001f`þöÏyy~Ed&\u000f%é^ìb0=%ùEdDä\u0017\u0007éÿJòäñYBRj`\\bÍ$ÁÉ\u00031öúörÃ.\u0012ÐËípWûë«\u0004kLÜÿºÞî\u001f?ztwwn³}]mÒ|ÿ(ÛÞäû:ÛOù¶ÚÕÅm¶ÿÛ£ü6ßÔ¨áÂR£sdÉã³3f´X\u0012LÏñ\u00193F+l±°c%\tc«ÁÔ\bN1ÁðÿäÏßÿHÿüý?ÿ#Á²ÄIÊôåfNÌÕM)¦ØPL\u0015NÅmj¹¼ÍÊ|²_LVbñ%3\u0013æ÷Ûå}\u0004Þ5¥\u0004S9¶\\cª\u0019´%õî&OB³n\t¦\u000e\r4S.\u0003` ÏD\u000b`\u001cS;ÐÀi\u000b \nSk\u0007\u0000g\u0010J`K\tfDÅ\b¡:\u0004aQ\u0013#\u0014s\b)56FbÆ\u0007½hÞ!´ÂL\u000e\fÕ¶ ©\u0001Â\u000e¡(fz`©¥­¥F\u001aÌôÀ\u000ekz\b%\u0003·CH$Y\u001e!\u0018á\u001dB(Ìl\u001c\u000fF¤G\b\u0010xÜ\u00181=\u0004Å|\u0010uF\u001a;86`N\u0006½xjy\u0004·ÓØ\u0017F}<´Øp9\u001dØÁz\b¦1g\u0003;x\u000fA\ræbÐ\u000bg\u001dTa.âc\"X*\u0000A0\u0003\u001du\bb0\u0003KE`\u0010!Ø\u0010¹\u001cðQ\u001c\u0010\u0012s)b$=\u0004Å\\Æü`ÒR\u0004k+0WxhÝ!\fÃ\\\u000fÆÅ¶\u0017­\ræ&¶\u0013Ú!Å|À1\u001eø\u0001üÒJanc;x\u0018\u0017\u0006\u0001 B\u001d`AuÐ²Cp\u0005ãÁ­î\u0010a1Èl\u0011Xè\u0010TÁ\u0010\u000e\u0010AJcMå(Bô\u0010\u001c¨\u0014#XÓÄ\u0012Hà\u0018!D \u0014\u0012#n\u0011ÊBøc\tK;!#\bIyPj\fÁTv\f!L\u0010\u0012A-ºg\u0007\u0007oã¨KÓó\u0005ÆEÄ,¦a2Ã\u0011\"¢C¸äù¡ì\u0010d,êJt½H;Ð¬CÑ^lgÔcñÐc\u001e\u0001ã\u00123H³\u001d0.*ºæºà\u0018Ø\u0010!\u0002¤\u0012X* ã@ì#\b\u0016ù¥A\u0018a<ÂÄ,ÔZw\bàÇ ÷µ!\u0011bà­ñ15V\u0006D/P!û\bI\u0006\bj:uQìaìÀ\u00179_=\u0004ÅrPa2\b\u0016{\u000bsý!b`©nøÁ\u0003\"æ\u0018¬9\u000e\u00111×\tñ\u0015 CÄÞÚP[\u0004YhÜw\b%ùa\u0010·°X\u0011aê\u00102Fè>B!Â\fä\u0011j\u0004AùÅ!Ì\u0018õzÑ\u0004K®bèõ¢Ù\u0018Bõu1DÃdÐ#\bFz½\u00189`½±µc½0Þ\u001b\u0017kÆ\u0010ºÓ¡¨\u0018òÃ0C[)ª\u001c3Ìö\u0010\ryj`-ésN\u0005D\u001cuf½\u001dBÕæX²\u001fö\u0010\u001cLb\u0004=ÄÆ½p\u001etp\u0012\u0010^B\u001ds\b\u0001¹O\u0007Ð\u000bì«ÄHu0<¬è=B`It°¬PÃ*e\u0004í#4$¶TÊï\u0011Öíï\u000e\u0011º\b;À>Sê3[r*\u0003Å\b¿Æí!è\u0000á\"&\u0005\u0004\u001dC¨>!´é!ø\u0018ÂØ\u001eB XðÅ#Ô(¢¯Ã`XQG\b\u0016ìÐ~\r3ðUÊ#`¾ö@2Í;ÖySæ×\u001ea9¤Eà¥\u001aÖt\u0006&\u0018!º^4£XØ[®º^4çXh\u001d#ü*8 \u0014,C\u0007 CQ¿NÖ2Fø¼õ\b\u0001:boyë-\u000fcaë\u0011R\u000eV(5®G¸UNì­P¦Ch;X)q*L¯\u0017£\u0006«-@ÐÎ\u0017@x\\Â:Ù#`äÄÀRÙi\u0016\u0010qL%U-\u0002V+ñÎS)H \u0016\u000b\u001eÇT®\u0017\u0003£Ïc_dÃ\u000fE±qûÉRÒ\u001e\u0002ö@1¥l8\u0006\b\u0005½-(6\u000fvZÊ6êÐXÐx\\¤a\u001dÂ`A\u0007Þ\u001aÑ!Ü~nà­i8FÜé ±·¨\u000eáöqÔ\u0015íéÐr°7\u0005éìÐ #f²\u0012=_,ÃÜ\f\u0011º\u000fò\u0016j¹CH@(ÌÍÀ¦ÂHa®ãR¦Ð«·&1ØÂéÆ\u0000¡é\u0010`®â^´?©á¡9vDû#:hs]\u0002f\u0016I0qS\u0015,Ã\u0004¦Øº][w¡rG£ Ïàtç\u00043\u000eÖ¶OÝµà1X}tw+§YáÂr\u0001RC\b°ÀgÉ~Îæy=¿)Êe¾deo²\u001dKçEvQíë|.ªëä¼\u0015\"ac)y\u0017¬XbJ°Æ\u0014Ã¾Qñ\u0016É\u0015Vn&V\u0016¤%\u0002kwøÆ\u0005<°îxRcfQãdÛ\u001cåZ¬üZÆ-£Ï>½{àdÕÙdU-nöÛb_ÌË|ºÊÊ}àdQfûýôÝryTÝ\u001fÝÔuµ98¨¥huZ^½Op²¯\u001fÊ|z³Ïw}^æú1ÚTü?ýÊ\u0001ìü÷w^\u0016G¯ÞÞýïsè\\2\u0001gn0\u0015<=>mÕ\u001fåõÇ²ØÎªM\u0015\u001bP°Xe¤ÐVM\bZ¿yþËÕ¶íb[\u0015:ßMÜù¾é\u0005t[ßÁ8\u000f>-Êbq?¢áiµÍ7Í\u0003\u0003^æÙ2ß\u001d±Ïek0cqµ­_BG°d\\®·\u00035²ùþË.Ûn½ä)M(Zl>ì¶¯\u0012ÃA$#*Z\u001b²½;ù\\+ÍAI\u001cåõ§m~`mbhý¦øídùÃõ·ÚõÈzöº8\u0014ûÉ®ºÙ,óe4Ü¡Ó\"¿\u0003_\u000eºÈçó¥\u001cº8ú:;½sºy\u0013~ÉðÀLÅ\u000eùÐz\u0006íÇ#,ÐåÅüôý\u0007§P\f\"\u0013GuÉ¤ +=¡h~wòúâ%êEÿÐâ&þ\f­ßÍ~y·t\u001dH?\b]4ö]UÙüAïGGê¢Úò|S\u0007^ ù×g_N^µl­nóW=ç\u0017ÙmQí&\u000fQvSW´°¨õl²ïî¬Ì³Ý²ô!ë9Î\r£4Ëó\tA«W÷û_\u0016ÝjQc¬ê¬ìGO0­ÌÕo/VNñ\u0003\u0018\u0015.B\\ÎÃ\u001b¨r@\u0010òãò·­Sm=Kýíúñþvàä®XÖ\u0017Sª\u0012\\äÅú¢ö×·E~wTÝO\t\"*ä­²B'8¹¿.7û)¼W\u000b¯ÕîxZíÖ\u0018!ä×|`Ù»m¾9Þ,EVW|cèâêèÅ×c°\u000f\u000et\u0011ß\u000eyÔ0 çÕÝîEâgü0r8*-eªûAF¯rnéM\bú+ø\u0001¡Ërþæ\u0012]ìgÅzã\f`aÐ¥l»¯²²öÔù\b4Ü\u001a£æV+O$:d×A£Bóêäø=º8ý¶¿ùêºàaýà8B\r|jiEQpÌµlë\u0005\u0004ðõÕåN¹ðÌK>þôäíw*ÐI6ÏË\u0003nq4_ÿü:»r\u001adÃ]%úùì¢/G+}/o6õ\u0001-Ú\u0002\u001b:o\u0011mç\u0004ýt¿(Ñåo_ëªt\u0016(OqÇîmVÃ[áåô\rO9ç\"ó²T)¥\\QØUWùtq³Û¹\u001aRV»öé$¤D*»Ge±É\u0017Ùvê\nõáãËªØ´Ïåô4_Ô M2¥=¥\u000fÙ<V<\u0019º?¼Ê¾8)Ó$ÒÏê\u001cnlûØô\u001ekâÙ?,6}\u001aû²Àa\u0016ÇG\u001ffyâ÷\u000f!ôØ,Øjz\u0006SýÓ¬>L\u001c§\u0017Yâ÷L¦\u0003Þd»«¼~]ç=÷;[\u0004:½>½ü-ñ;ÈF\u0003ëkx·\\~O\u00114ÿzñîíÜÉVGò§íÛõVR¡«òUáÖ\u0002Z¶b,\nÅf]æ\u001fëìªoDFr\u0013e&\n-Þ½}òöe»º¹Íw«²ºkªµÓ@W'Î\u001f9Ý\r­ð¢\u0018Þ¸e¯ã^\u0015)ó:?^DõA Ë§Ïóùs§Ùøòà4\u001f6eÛÀÐºzÿùÞÍ4Ú6eE\u0011á6^­0G\u000f×û7®V\u001bÒ\nÛaMzZÜ\u0016Ëh\u0013hõþÛñëoN6Ò\f»þRl+t¹\\ç_ÇµâtT|h;%¨xþüxõÖÉóVuX ÍÔ\u0012]>\\î\u001e:-ÂW»ä?>%8ÝlÿõO7\u0019\u0018éëá\u00195 Ú}\u0000\"a\u0017âsº7Et¥%\u0012Ae?Ü¬\u000e9ïÄÅ\u001eÖ\u0000Ëi\\J*\u0016GÇ\u0017GÏ\u0012¿Ët\u0005ä\fWáÈÈ\u001a` ±½w¤Í7 |r·Ë¶õÚe>äßøÈ\u0019ZýúóÊ\u00150KºdÆå]]\u001a[¶\u001a9ÊOö¯»t\u001aÒÆóÏßÿxtðãÿCþý\u001fÈ_>n¾¼Ì²A5éêÑ`\u001d@)êZ\u000f[4º|Èç¥Ë\u001dËÇJÌ÷CÄ(¿{±üìr\u0007^(¸*Ó:öÌ¾\u0018õCWmnöcUG WOÖ\u000f¯jj=ýRl\u000e,ÊVV¥^N\b¿ÝýâÇL:ä\r:)®·E¶Cuµ¬\\³ñ\u0005ëÌB¦-§o\u0018â©µÖÒT¼\tÓjxÄN©qgÍsÊSeE¥Pñ\u0010\u0015)a\nnV\u0014ná\u0017àù{é~i\u0010\u0013A\rujûþGÎDÊ)'¬ÅñÔjnl«§q#Ú~x*4×¶1£Y\u001e4Vöîáâ4xõFçÎ9igÍsÂé³B²QïÌ`H6ÝÃ¯63Ùçp\u001c©Æ|ÐÃ$RÞ­æþ¥õúgÖ'Z\u001c%!\\A\u000f%!¡\u001fJB´\u001døð4vv÷ÎÖOß¿EÚ÷s\u001aÂþ&Ø\u0011?Oð5\u0018¾o\"\u0004SxßI\u0018\u0014\u0017kÃ´â\u0019u|\rØåèÉ¶Ú×c\u0015'$L\u001eÔ\bÌ>g4Ôt/ö\"ÛdEùu¬\u0013b¡h÷kA=p_Þ¿[Ô\u000f¡N\tZÏóS!|µ\u000e]|,®·eî\u001a¤¯Ç¡aV]ÏM¶Ì\\ò¶\u0015Ú×ùµoÑRø\u0011\u0001Sú1ð68_ÉÕ \u00160¶Þ\u0011\u001a]Õù¦ü\u0019­åk·9O{|Aîz«ïênRVëj²*võþ;EýP;j\u000f?®·y]ÔÕnÌ\bIPñêí¬zóÏwÏï\u0011¶5ÂôÝý^G\u001f\u0017Õîð\u0019×ÖâEõòÙ\th¥¤ÕjÿÂµvWìWR?\u0015õgÛ\u000fùuuG\u0013ÐAÿ\u0016]Íöï¾¸~;zT\\V;ôC±Y)ÚîþõÏÝ®Zg?:,÷SBÿä \rßñu¶\u000eÈÜ\b;ÍïÓâëó\u0017­ç_\tw\u00014èêåíÝ/{g\b\u0012Ø2\u000eç\"òOOg§ùè¦äøíOa\u001dSl¶7õuµÌ§Ë|Q\\CÚ5´Åï14\u001fLB\u001c]Þ\\^,\u0012lËl_TpÖ;ýóïÿ\u0018ý/ÁÉuv_æ5ì²\b\u001c\\?lóiCGî\u000bØXÔ©ÂÔ\b\u0006÷SÉÛ´ª\u000e'¹Æ6.o>Ö;§Bûiò,0ÄY\u0013\u001agÖ>k~\u0002òzdNQ±û¹Þ8íäSô¼9Vá¬;Vq×ýc\u0015Î\u0010<;\u000bË}É\u0019\rc\u0006\u0007;\u001d\u001f\u0006)\u0019Ê^|ýÙ.xÿïj\u0001(;D­ÓÌCöx*ß:Æ0áëÌÀÄádÈ7hì+P±KR«Ù®tk'Öë¹£\u001cÓ\u0003dß\u001e:'?8ù¤áèêînöÁÕ=f<÷g?=A¯²oß\\\rCë~ªÜ:j¦\u0014p\u0012h\u0001à{ì\u001a¨'\u000b\u000eg Í¶)`bÚçûâ_ÿÜ m¶ËÐ.ÏÊâ[¶CÍ§åN\u0017÷ìpÇ\u0012þ`¬ØNà|bz³+ø\u001bÜ_\u0015\u0013¿Â\u0000\u0010WO¸h\u0018ÅÃiÝ2_ym2\f.XÆµ4¹òC\u000f#¦¹{¢Ã\u0018z[ßþ^oÅ×`üH÷ÐÖ\u000fr»¼£\u0014É\u0013(}#<¡°\u0016ûÎ<\u000f_îº\u0001Mß¼ÝbÚ|m¿³Ë|·Ï\u001föÅr3öîg×|$\u0004W6ÁIYeËb³Ù·\u0007ØGï²õzä$x+Ç×ë\u0003\b´¨ª÷«kpYP\u001fÉÎA81\u001a¨¹¤jÆ\u0019Òixâ\u000e?É\fî!eý/U3âáÞ\t!Î~iNHÝ n³bS_wÙ²ÈÊhp\u0005kX!hoI-\u0011ã©1RÄX*\u0011Óð\"fS¨MåÙTÁ\u0015C¦\u0014Qã¯\f¢*Õ³æJ¶Ïxs\u0015ÚdjÑðÊÌ8I5h£\u0019ß\u0017GL#FR=c\n1*Ä$\u0004ÁH­rÆxjáÂ\u001f×ªá?\u001cZ%è° á´:Yð`ÆLja\tjÀKT*\b!\f1*$R\u000e7\u0010\tDJ|\u0001JUs#`¡ÞÀh#\u0003\n4Ý\r¨V\r\f\u0016µÌ·\u0018XßCtÁ\u0002\nnRøe`¯û£C\u0014HJg\fì¤\u001a\u001cq\rnÜHÍÚÔ\"\u001a§\u0003<xã¢ÌBÿT@°r WªáF¸­\u0006\"^HÌ(\\ËÐ\u0002ñîßAjq4\u0004\n`Ccp½jßk/R/>\u001eÜ»\u0007{,p@{\u0018gÚSË1M\u0006ç¼î\u0005øD\u000b6l(O5Òax¸ëÆY3ãH7#èâ\u001fFÆ¡[3¨3`c¬@Ô!fÔ%!\u0005\u0014ðÉm\f\u001d³ôÌzÆ\u0001!¤ãZ%¡>OëÜßAÃ\u001d\f&\"©mïÄJGÑÔ\u0011@ \u000e?\u0016ví>0UÔ\u0000½éÌ\u0013Ùå\u0004ñ\u00165Üa\u0010/zzñ 8IÙÌº»#\u0010ç$\bÃ\tÈpåA\u001cÀ\nÄøÌ'\u0015÷)'O9áRj\u0006Ì\u0004r<uJ\u001fCN¡Õ=£¬îÞJNR\u000b\u0012®hÈW\u0018_×\u0002ò\u001a2Ï%\u0019Óà¦òu)È[ás\u0019@ËÔµi¹\\öByÐàj¤<ÒïGî'@7íyÄ\u000bøÉ7µ?aÿNmùá~ê~\u001eÜÏnJ\u0013¬ìçMQïÝñÛl¿Û|vSJÓüimö«jw=­áªÌêü\u0007÷âëG´«j¸³äG´_d%<÷f¦\u0016°\u0011ðâ©1oè[\u0002\u0010øT»¬ \u0004¬0ÿº÷\u000bWQ¨Q¦éÓTQ\u0003Cg4ÕÞ\u000eÙÚ\u0011¢\u0006Kü\u000bb9\u0016\u0018NDùeÃï\u0018Ç\t,Ä¹¥(|\u0015\t\u000b\u0005h?ÿÿÏêR×jã\u0003æßAÖÿ¢ ÚN\u0016ð\u0016fú·çÏ©'Æ\u0019i\u001b6¸¯\t=ÇIµZíózJRa,!\"V\u0013\n²ðm@µ,ì3ú<\bQ\u001fÃïî.Ú\u001d\u0001HÖ\f¼{k}h\u0013áJ®#ýÏäSæÎaáßÎ4Âl(\fÿæÅ\u001eÍ=yb¤\u0013\u0016­0\u001f\bS¢Y$ytdô²\u0014CIAbÉ'3õ;À[ñ )XÉ\u0019¼*\u001cÞ\u0007I5´± =xAÓ\nê £v0zV<%ÞXÛJ\u000eé\u0002ÿ0\u0014ÂxIEZÉ,$å\\Æ\u00012?\t´tïù\"\u0012\u0011\u000f§zÊxl¤D\u0012,&â´é²%\u001aHñ\u0001Ô>\u000b-ÔAV)\u0019»)\r-g\u0010|\u0013{\u001e¡5k,T¾(ù\u0002/ê\u0004¾Iã\u000bØ¸I ä¸\"\u0014\u001cíû·\u001bÿ×/ (*´04ß}YÜÕî3'÷\tØ¿é3§äüü¿ÿ\u0007¶¤Á<\u0000\u0000"
+          }
+        },
+        "response": {
+          "status": 204,
+          "statusText": "No Content",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Credentials",
+              "value": "true"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "https://www.paston.es"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 18:40:29 GMT"
+            },
+            {
+              "name": "Request-Context",
+              "value": "appId=cid-v1:a449a586-8786-487f-a449-dc1b282a2628"
+            },
+            {
+              "name": "Server",
+              "value": "nginx"
+            },
+            {
+              "name": "Vary",
+              "value": "Origin"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 0,
+            "mimeType": "text/plain",
+            "compression": 0,
+            "text": ""
+          },
+          "redirectURL": "",
+          "headersSize": 277,
+          "bodySize": 0,
+          "_transferSize": 277,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "51.8.44.252",
+        "startedDateTime": "2026-12-30T18:40:30.070Z",
+        "time": 102.68799999903422,
+        "timings": {
+          "blocked": 9.107999999695924,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.184,
+          "wait": 92.93200000050979,
+          "receive": 0.4639999988285126,
+          "_blocked_queueing": 8.810999999695923,
+          "_workerStart": -5.327,
+          "_workerReady": -5.203,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        },
+        "_connectionId": "4734"
+      }
+    ]
+  }
+}
